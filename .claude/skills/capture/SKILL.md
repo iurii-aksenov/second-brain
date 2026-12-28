@@ -15,11 +15,17 @@ Goal: after any conversation the wiki knows a little more and is a little better
 - State: mood, workload, health, worries. Only into `private/`.
 - Open questions they want to resolve later.
 - Promises in both directions: who, what, to whom, by when. Also fulfilled and cancelled ones.
+- Corrections: where they said the agent was wrong.
 
 Skip what the wiki already has (check first), one-off technical details, and your own advice presented as their decision.
 
 ## 2. Where to write
-Use the table in the `ingest` skill (step 3). One short line with a date. Promises go to `private/commitments.md`; closed ones move to "Closed" with a date and outcome. A topic that will grow gets its own page and a line in `wiki/index.md`.
+Use the table in the `ingest` skill (step 3). One short line with a date. Fix the page that is the fact's home and link from the others. A topic that will grow gets its own page and a line in `wiki/index.md`.
+
+- **Promise** → `private/commitments.md`. Closed ones move to "Closed" with a date and outcome.
+- **Decision** → `private/decisions.md`: what, when, why, what they expect, when to check. What they did not say is "not recorded".
+- **Important guess** → `private/hypotheses.md`, after checking that it is not there yet. When they answer, write the answer with a date and fix the source page.
+- **Correction** → `wiki/lessons.md`: what went wrong and the rule that prevents it.
 
 ## 3. Build links (required)
 - On every touched page add `[[wikilinks]]` to related people, projects, topics and places.

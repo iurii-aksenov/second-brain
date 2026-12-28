@@ -5,15 +5,27 @@ updated: 2026-01-01
 sources: []
 ---
 
-# Now (snapshot of 2026-01-01)
+# Now
+
+Snapshot of 2026-01-01.
+
+## Where the time goes
+| What | Share of the week | Until when | Page |
+|---|---|---|---|
 
 ## Work
 
 ## Home and money
+General line only; numbers in [[money]].
 
 ## Health
-One line; details in `private/health.md`.
+One line; details in [[health]].
 
 ## Goals
+| Horizon | Goal | Next step |
+|---|---|---|
+| This month | | |
+| This year | | |
+| Three years | | |
 
 ## History
