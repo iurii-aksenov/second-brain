@@ -77,7 +77,7 @@ In Claude Code, connectors you turned on in claude.ai or MCP servers you added a
 
 ## Start
 
-1. Press "Use this template" or copy the files, and **make your copy private**: it will hold your life. A fork of a public repository is public, so do not fork.
+1. Download the files (Code → Download ZIP) into a new **private** repository: it will hold your life. A fork of a public repository is public, so do not fork.
 2. Fill in the placeholders in `AGENTS.md` (your name, language, how you like to be spoken to).
 3. Install the secrets hook:
    ```bash
