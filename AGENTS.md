@@ -45,6 +45,13 @@ Language: pages in <LANGUAGE>. File and folder names in Latin, kebab-case.
 4. For emotions, decisions, relationships, read `private/psychology.md` and the latest entries of `private/journal.md`.
 5. For people, money and agreements, read `private/commitments.md`. Before advice on an important choice, read `private/decisions.md`.
 
+## Sync (several agents and devices)
+
+- **At the start:** `git pull --no-rebase`. If it fails (conflict, no network, someone else's edits in the same files), say so and overwrite nothing.
+- **At the end, after capture:** commit only your own files (`git add <paths>`, never `git add -A`), then `git pull --no-rebase` and `git push` to the private remote. Leave other uncommitted changes alone.
+- **One agent writes.** Subagents read and report back. Parallel sessions do not edit the same files.
+- **Turn off timed auto-commit** in editor plugins (for example Obsidian Git): it commits half-written work.
+
 ## Rules
 
 1. **Fact vs interpretation.** <NAME>'s words are facts. AI conclusions are marked *hypothesis*. Advice from old assistant chats is not <NAME>'s decision.

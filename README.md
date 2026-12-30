@@ -47,6 +47,10 @@ Four tables do most of the work, because many skills read and write them.
 - **Hypotheses.** The agent's guesses about you. It asks about one at a time and writes your answer.
 - **Lessons.** Every correction you make becomes a rule.
 
+## Several agents, one base
+
+Claude Code, Codex, Cursor and your phone can all work with the same files. Git is how they stay in step: every agent pulls before it starts, commits only its own files and pushes when it is done. One agent writes at a time, the others read. The log merges by union (`.gitattributes`), so two entries do not conflict.
+
 ## Rules that matter most
 
 - **Your words are facts, the agent's conclusions are hypotheses** and are marked as such.

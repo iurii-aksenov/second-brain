@@ -37,5 +37,5 @@ Use the table in the `ingest` skill (step 3). One short line with a date. Fix th
 - Sensitive things only in `private/`. Never write passwords or document, card or account numbers.
 - Nothing new and lasting: write nothing.
 - A line in `wiki/log.md`: `- YYYY-MM-DD capture: <what> → <pages, new links>`.
-- Commit with a clear message.
+- Commit and push as the "Sync" section of `AGENTS.md` says.
 - End the reply with one line: "Saved: … (pages)".

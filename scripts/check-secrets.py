@@ -11,7 +11,7 @@ PATTERNS = [
     ("IBAN", re.compile(r'\bAE\d{2}\s?(?:\d{4}\s?){4}\d{3}\b')),
     ("Emirates ID", re.compile(r'\b784-?\d{4}-?\d{7}-?\d\b')),
 ]
-files = sys.argv[1:] or subprocess.run(['git','diff','--cached','--name-only','--diff-filter=AM','-z'],capture_output=True,text=True).stdout.split('\0')
+files = sys.argv[1:] or subprocess.run(['git','diff','--cached','--name-only','--diff-filter=AMR','-z'],capture_output=True,text=True).stdout.split('\0')
 found = 0
 for f in filter(None, files):
     if not f.endswith(('.md','.txt','.json','.csv','.yml','.yaml')): continue

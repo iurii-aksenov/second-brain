@@ -1,0 +1,2 @@
+# every agent appends to the log: keep lines from both sides
+wiki/log.md merge=union
